@@ -141,6 +141,11 @@ HGM 没改自我修改的方式（初始 agent、实验设置都沿用 DGM），
 
 附录 C.2 说实验总共约 **5000 美元**（含三种方法），而 DGM 单跑一次 SWE-bench 就要约 22000 美元。不过这主要是因为换了便宜模型（GPT-5-mini、Qwen3-Coder），不全是方法本身的功劳。
 
+| Benchmark             | Expansion Model                | Evaluation Model             |
+| --------------------- | ------------------------------ | ---------------------------- |
+| SWE-bench Verified-60 | GPT-5                          | GPT-5-mini                   |
+| Polyglot              | Qwen3-Coder-480B-A35B-Instruct | Qwen3-Coder-30B-A3B-Instruct |
+
 ## **总结**
 
 - HGM 本质上是 **DGM 的工程优化版**：自我修改方式不变，只换了搜索策略。

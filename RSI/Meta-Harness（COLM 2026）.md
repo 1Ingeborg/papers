@@ -1,5 +1,7 @@
 # Meta-Harness（**COLM 2026**）
 
+![image-20261202224006969](./Image/Meta-Harness%EF%BC%88COLM%202026%EF%BC%89/image-20261202224006969.png)
+
 ## **Abstract**
 
 目前 Harness 在很大程度上仍依赖人工设计，而现有的文本优化器（Text Optimizer）并不适合这一场景，因为它们对反馈信息（feedback）进行了**过度压缩：要么不保留历史记忆，要么仅依赖标量分数（Scalar Score），要么将反馈限制在简短的模板或摘要之中**。
